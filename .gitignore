@@ -1,0 +1,25 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated artifacts (per-stage exports, encrypted runs, etc.)
+outputs/
+
+# Belt-and-braces denylist documenting what should never get committed
+# under outputs/ even if someone unignores the dir during development.
+outputs/**/*.zip
+outputs/**/*.tar.gz
+outputs/**/*.log
+
+# Untracked checkpoints (only v1 is committed for now)
+checkpoints/best_chestcnn.pt
+
+# C++/CMake build artifacts (openfhe_test/build, etc.)
+build/
+*.o
+*.so
+openfhe_test/test_openfhe
+openfhe_test/test_openfhe_direct
+.vscode
+compile_commands.json

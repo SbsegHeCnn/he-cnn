@@ -1,0 +1,11 @@
+# Keep the docker build context small. The arm64 client keygen Dockerfile
+# only needs pi-cross/CMakeLists.txt and src/main_client_keygen.cpp; the
+# rest of the project (large key bundles, build artifacts, outputs/...)
+# is irrelevant and would otherwise be streamed into the daemon.
+build/
+keys/
+keys_client/
+**/*.bin
+**/*.o
+**/*.a
+.git

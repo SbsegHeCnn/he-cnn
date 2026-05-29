@@ -1,0 +1,6 @@
+medmnist
+torch
+torchvision
+scikit-learn
+tqdm
+numpy
